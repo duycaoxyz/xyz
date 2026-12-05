@@ -32,6 +32,13 @@ Self-hosted AI stack running 24/7 with zero cloud lock-in and 48 shared operatio
 
 Compiled and benchmarked `llama.cpp` (`rdna-boosts`), `hipfire` (Rust RDNA kernels), and `Nib` (ROCm 7.2.4) across owned AMD RX 7900 XTX (48 GB live VRAM), Radeon AI PRO R9700 (32 GB), and owned 2x Tenstorrent Blackhole p150a cards. Tested LLMs include Qwen4-35B-A3B, Inkling 2 Mini, Qwen3.6-35B, Qwen3.8-27B, Nemotron 3.5 30B (1M context), Gemma 4 26B, plus ComfyUI 4K media pipelines (Qwen-Image, MOSS-Image, Wan 2.2, SeedVR2).
 
-## Public playbooks and tools
+## Open-source repositories
 
-See [duycaoxyz/ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook) for the sanitized standards, checklists, and runnable Python linters (`prose_lint.py`, `site_lint.py`) behind these deployments.
+Everything I have built across infrastructure, growth ops, fleet standards, and local 4K video is split into focused public repos:
+
+| Repo | Focus |
+|---|---|
+| [sovereign-ai-stack](https://github.com/duycaoxyz/sovereign-ai-stack) | Proxmox dual-GPU serving, Hermes + Telegram gateway, Grokbot voice-to-MCP, OAuth 2.1 remote MCP, self-hosted search and hybrid RAG |
+| [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook) | Fleet standards, RAG/workflow/security playbooks, and runnable zero-dependency Python QA linters (`prose_lint.py`, `site_lint.py`) |
+| [ai-growth-ops](https://github.com/duycaoxyz/ai-growth-ops) | Anonymised Telegram MTProto pipeline classification, DocSend/CRM joins, X browser-agent cohorts, Notion/AFFiNE sync, and 6-hourly CRM audit agents |
+| [ai-video-pipeline](https://github.com/duycaoxyz/ai-video-pipeline) | Code-driven 4K launch films: HyperFrames, beat-grid alignment, local Qwen-Image stills, Wan 2.2 motion, SeedVR2 4K upscaling |
