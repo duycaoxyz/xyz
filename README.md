@@ -1,6 +1,6 @@
 # Duy Cao
 
-Founder, operator, and hands-on AI deployment builder based in Melbourne, Australia. I design and ship sovereign local-model infrastructure, autonomous sales and CRM systems, hybrid RAG, and production agent workflows from bare-metal GPUs up to executive outcomes.
+Founder and hands-on AI deployment builder based in Melbourne, Australia. I design and ship sovereign local-model infrastructure, autonomous sales and CRM systems, hybrid RAG, and production agent workflows from bare-metal GPUs up to executive outcomes.
 
 Live hardware and 33-model benchmark tracker: [ai.duycao.xyz](https://ai.duycao.xyz) | Playbooks and linters: [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook)
 
