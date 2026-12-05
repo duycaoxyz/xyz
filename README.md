@@ -30,7 +30,7 @@ Self-hosted AI stack running 24/7 with zero cloud lock-in and 48 shared operatio
 
 ![Measured local GPU decode speeds and bare-metal engineering wins](assets/local-benchmarks.svg)
 
-Compiled and benchmarked `llama.cpp` (`rdna-boosts`), `hipfire` (Rust RDNA kernels), and `Nib` (ROCm 7.2.4) across owned AMD RX 7900 XTX (48 GB live VRAM), Radeon AI PRO R9700 (32 GB), and owned 2x Tenstorrent Blackhole p150a cards. Tested LLMs include Qwen4-35B-A3B, Inkling 2 Mini, Qwen3.6-35B, Qwen3.8-27B, Nemotron 3.5 30B (1M context), Gemma 4 26B, plus ComfyUI 4K media pipelines (Qwen-Image, MOSS-Image, Wan 2.2, SeedVR2).
+Compiled and benchmarked `llama.cpp` (`rdna-boosts`), `hipfire` (Rust RDNA kernels), and `Nib` (ROCm 7.2.4) across owned AMD RX 7900 XTX (48 GB live VRAM), Radeon AI PRO R9700 (32 GB), and owned 2x Tenstorrent Blackhole p150a cards. Tested LLMs include **Qwen4-35B-A3B abliterated** (live dual-card IQ4_XS multimodal), Inkling 2 Mini abliterated, Qwen3.6-35B, Qwen3.8-27B, Nemotron 3.5 30B (1M context), Gemma 4 26B, plus ComfyUI 4K media pipelines (Qwen-Image, MOSS-Image, Wan 2.2, SeedVR2).
 
 ## Open-source repositories
 
