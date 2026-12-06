@@ -1,44 +1,33 @@
 # Duy Cao
 
-Founder and hands-on AI deployment builder based in Melbourne, Australia. I design and ship sovereign local-model infrastructure, autonomous sales and CRM systems, hybrid RAG, and production agent workflows from bare-metal GPUs up to executive outcomes.
+Technology entrepreneur and Mechanical Engineering graduate based in Melbourne, Australia. 11+ years across enterprise partnerships, commercial banking, and early-stage product building (Commonwealth Bank, Banxa, Sky, functionSPACE), paired with hands-on AI systems engineering: production web applications, tool-calling client agents, eval-gated RAG, and bare-metal local GPU inference.
 
-Live hardware and 33-model benchmark tracker: [ai.duycao.xyz](https://ai.duycao.xyz) | Playbooks and linters: [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook)
+- Live hardware and 38-model benchmark tracker: [ai.duycao.xyz](https://ai.duycao.xyz/)
+- Onchain prediction market beta application: [beta.functionspace.app](https://beta.functionspace.app/)
+- LinkedIn: [linkedin.com/in/duycaoxyz](https://www.linkedin.com/in/duycaoxyz)
 
-![Production AI architecture spanning owned GPUs to frontier routing](assets/fleet-architecture.svg)
+## 12-Month AI Acceleration
 
-## Work systems (clients anonymised)
-
-Production revenue automation and client AI deployments running across isolated Linux containers.
-
-| System | What it runs | Measured outcome |
-|---|---|---|
-| Sales intelligence loop | Multi-source ingestion joining chat history, deck analytics, call transcripts, and search enrichment into CRM stages | 2,536 partners tracked; 247 active rooms swept twice daily by agents |
-| Investor and outbound engine | Automated daily email batches, deck-engagement nudges, warm referrer mapping, and browser-agent outreach cohorts | 463 contacts joined across 173 rooms and 327 viewers |
-| Autonomous CRM hygiene | Scheduled 6-hourly oneshot coding agent auditing deal velocity and flagging stale opportunities | Runs continuously with zero manual triage |
-| Client AI deployments | 30-min ad enquiry attribution pipelines, sensor telemetry dashboards, booking/client portals, broker AI co-pilot, and RFQ apps | Shipped across engineering, services, and financial clients |
-
-## Personal infrastructure
-
-Self-hosted AI stack running 24/7 with zero cloud lock-in and 48 shared operational standards.
-
-- **Always-on agents and voice:** Telegram gateway, persistent tmux bridge to coding agents, and local multimodal voice (LFM3-Omni 0.18s first audio, Whisper v3 turbo, Kokoro TTS).
-- **Remote VM MCP v2.0:** Zero-dependency Node Streamable HTTP MCP server with OAuth 2.1 PKCE, 14 read/write tools, secret-path denylists, and async session spawning.
-- **Zero-cost search and hybrid RAG:** Self-hosted SearXNG into CPU FlashRank into Crawl4AI Playwright extraction, paired with SQLite FTS5 + 1024-dim local GPU vector search (19 ms warm query, eval-gated).
-- **Automated AI radar:** Weekly AU/USD hardware and 33-model benchmark tracker ([ai.duycao.xyz](https://ai.duycao.xyz)), daily Tenstorrent Discord/GitHub/HF watch summarized on local GPUs, and daily hardware price tracking.
-
-## Local models and bare-metal GPUs
-
-![Measured local GPU decode speeds and bare-metal engineering wins](assets/local-benchmarks.svg)
-
-Compiled and benchmarked `llama.cpp` (`rdna-boosts`), `hipfire` (Rust RDNA kernels), and `Nib` (ROCm 7.2.4) across owned AMD RX 7900 XTX (48 GB live VRAM), Radeon AI PRO R9700 (32 GB), and owned 2x Tenstorrent Blackhole p150a cards. Tested LLMs include **Qwen4-35B-A3B abliterated** (live dual-card IQ4_XS multimodal), Inkling 2 Mini abliterated, Qwen3.6-35B, Qwen3.8-27B, Nemotron 3.5 30B (1M context), Gemma 4 26B, plus ComfyUI 4K media pipelines (Qwen-Image, MOSS-Image, Wan 2.2, SeedVR2).
-
-## Open-source repositories
-
-Everything I have built across infrastructure, growth ops, fleet standards, and local 4K video is split into focused public repos:
-
-| Repo | Focus |
+| Period | Milestone |
 |---|---|
-| [sovereign-ai-stack](https://github.com/duycaoxyz/sovereign-ai-stack) | Proxmox dual-GPU serving, Hermes + Telegram gateway, Grokbot voice-to-MCP, OAuth 2.1 remote MCP, self-hosted search and hybrid RAG |
-| [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook) | Fleet standards, RAG/workflow/security playbooks, and runnable zero-dependency Python QA linters (`prose_lint.py`, `site_lint.py`) |
-| [ai-growth-ops](https://github.com/duycaoxyz/ai-growth-ops) | Anonymised Telegram MTProto pipeline classification, DocSend/CRM joins, X browser-agent cohorts, Notion/AFFiNE sync, and 6-hourly CRM audit agents |
-| [ai-video-pipeline](https://github.com/duycaoxyz/ai-video-pipeline) | Code-driven 4K launch films: HyperFrames, beat-grid alignment, local Qwen-Image stills, Wan 2.2 motion, SeedVR2 4K upscaling |
+| Nov 2025 - Jan 2026 | Adopted Claude Code and rolled out agentic engineering across the full functionSPACE team within two months. |
+| Feb 2026 | Deployed autonomous agent gateways (Hermes) across daily GTM, CRM, and research workflows. |
+| Jun - Oct 2026 | Built bare-metal local inference from a mini-PC and AMD Radeon R9700 eGPU to dual RX 7900 XTX GPUs (48 GB VRAM), benchmarking frontier open-weight drops daily (Mistral Large 4, Qwen4-35B-A3B, Inkling 2 Mini). |
+| Nov - Dec 2026 | Ordered 2x Tenstorrent Blackhole p150a accelerators to explore non-Nvidia/AMD hardware alternatives and help advance sovereign local AI in Australia. |
+
+## Public Repositories
+
+| Repository | Focus |
+|---|---|
+| [sovereign-ai-stack](https://github.com/duycaoxyz/sovereign-ai-stack) | 4-container Proxmox fleet on dual AMD RX 7900 XTX GPUs (`llama.cpp`, `hipfire`, `Nib`), 8.8x SSD weight-load speedup, 91% ROCm idle-power drop (106 W to 9 W), OAuth 2.1 PKCE MCP servers, and Tenstorrent Blackhole roadmap. |
+| [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook) | Production playbooks and zero-dependency Python linters for eval-gated hybrid RAG (SQLite FTS5 + 1024-dim local GPU vectors, 19 ms warm query), multi-agent verification, and mobile-first UI/prose QA. |
+| [ai-growth-ops](https://github.com/duycaoxyz/ai-growth-ops) | Multi-source investor and partner CRM pipelines (Telegram MTProto, DocSend, Fireflies, self-hosted SearXNG/Crawl4AI), autonomous pipeline audits, and Notion/AFFiNE sync. |
+| [ai-video-pipeline](https://github.com/duycaoxyz/ai-video-pipeline) | Local 4K launch-film pipeline using HyperFrames HTML-to-video, beat-grid alignment, Qwen-Image stills, Wan 2.2 motion, and SeedVR2 upscaling. |
+| [xyz](https://github.com/duycaoxyz/xyz) | Architecture overview across local inference, enterprise deployments, and open-source benchmarks. |
+
+## Selected Production Deployments
+
+- **Onchain Prediction Market Beta ([beta.functionspace.app](https://beta.functionspace.app/)):** End-to-end onchain trading, deposits, real-time odds pricing, Simple/Pro trading views, ZeroDev passkey smart-account onboarding, and Arbitrum One volume tracking.
+- **IoT Telemetry & Tool-Calling "Ask the Data" Agent:** Live 15-minute dataTaker facade sensor pipeline across 37,765 samples paired with a tool-grounded analyst agent (deterministic Python query tools, BOM weather data, prompt-injection-isolated search; flagged 4 miscalibrated probes and 3 dead channels).
+- **Engineering Tender & Specification RAG:** Hybrid retrieval and drafting system over 1,000+ historical engineering projects, gated on a golden eval set with explicit refusal rules.
+- **Hardware & 38-Model Benchmark Platform ([ai.duycao.xyz](https://ai.duycao.xyz/)):** Weekly automated pipeline tracking AU/USD GPU street pricing, OpenRouter rankings, and 228 verified Artificial Analysis and Epoch AI scores (including Mistral Large 4, Qwen4, Inkling 2, GPT-6.2, and Gemini 4).
