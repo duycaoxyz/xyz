@@ -2,7 +2,8 @@
 
 Full-stack AI engineering, rapid Proof-of-Value systems, sovereign local GPU inference, and open-weight model benchmarking built in Melbourne, Australia.
 
-- Live hardware and 38-model benchmark platform: [ai.duycao.xyz](https://ai.duycao.xyz/)
+- **Live full-stack AI PoV workbench (FastAPI + React/TS + SSE + RAG + Eval Gate):** [ai.duycao.xyz/pov/](https://ai.duycao.xyz/pov/) ([source](https://github.com/duycaoxyz/pov-workbench))
+- **Live hardware and 38-model benchmark platform:** [ai.duycao.xyz](https://ai.duycao.xyz/)
 
 ![Fleet Architecture](assets/fleet-architecture.svg)
 
@@ -19,7 +20,8 @@ Full-stack AI engineering, rapid Proof-of-Value systems, sovereign local GPU inf
 
 | Repository | What is inside |
 |---|---|
-| [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook) | Runnable FastAPI tool-calling analyst, SQLite FTS5 + vector hybrid RAG with golden eval harness, production playbooks, fleet eval/QA/HITL standards, and zero-dependency Python QA linters (`prose_lint.py`, `site_lint.py`). |
+| [pov-workbench](https://github.com/duycaoxyz/pov-workbench) | **Live full-stack AI Proof-of-Value app** ([ai.duycao.xyz/pov/](https://ai.duycao.xyz/pov/)): FastAPI + React 19/TypeScript + Docker, SSE tool-calling IoT telemetry analyst, SQLite FTS5 + 1024-dim RAG with citations & refusal gate, live PII redaction, golden eval runner, and pluggable Mistral API / local `llama.cpp` synthesis. |
+| [ai-deployment-playbook](https://github.com/duycaoxyz/ai-deployment-playbook) | Runnable FastAPI tool-calling analyst, SQLite FTS5 + vector hybrid RAG with golden eval harness, medallion data assurance pipeline, production playbooks, and zero-dependency Python QA linters (`prose_lint.py`, `site_lint.py`, `site-qa`). |
 | [sovereign-ai-stack](https://github.com/duycaoxyz/sovereign-ai-stack) | Dual-GPU Proxmox single-card serving architecture, ROCm idle-power systemd tuning (106 W to 9 W), full-duplex local voice stack, `pve` host resilience, OAuth 2.1 PKCE MCP design, and self-hosted SearXNG/Crawl4AI retrieval. |
 | [ai-growth-ops](https://github.com/duycaoxyz/ai-growth-ops) | Multi-source CRM and outreach pipelines (Telegram MTProto, DocSend joins, Fireflies transcripts, self-hosted SearXNG/Crawl4AI), autonomous pipeline audits, and Notion/AFFiNE sync. |
 | [ai-video-pipeline](https://github.com/duycaoxyz/ai-video-pipeline) | Local 4K launch-film pipeline using HyperFrames HTML-to-video, beat-grid alignment, Qwen-Image stills, Wan 2.2 motion, and SeedVR2 upscaling. |
