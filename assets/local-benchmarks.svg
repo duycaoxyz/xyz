@@ -1,59 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Measured bare-metal GPU decode throughput and infrastructure tuning results on owned AMD silicon">
-  <rect width="860" height="250" rx="10" fill="#0F0F11" stroke="#27272A" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 284" width="860" height="284" role="img" aria-label="Measured Qwen4-35B-A3B rdna-boosts and bare-metal GPU decode benchmarks on dual AMD RX 7900 XTX">
+  <rect width="860" height="284" rx="10" fill="#0F0F11" stroke="#27272A" stroke-width="1.5"/>
 
-  <!-- Left panel: Decode speed -->
-  <text x="24" y="34" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Measured local decode (single 24-32 GB GPU)</text>
+  <!-- Left panel: Measured local decode -->
+  <text x="24" y="34" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Measured local decode (single RX 7900 XTX 24 GB, ROCm 7.2.4)</text>
 
-  <text x="24" y="66" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Qwen3.6-35B (hipfire mq4r)</text>
-  <rect x="205" y="54" width="175" height="16" rx="3" fill="#27272A"/>
-  <rect x="205" y="54" width="175" height="16" rx="3" fill="#0D9488"/>
-  <text x="388" y="66" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">259 tok/s</text>
+  <text x="24" y="68" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Qwen3.6-35B (hipfire mq4r)</text>
+  <rect x="214" y="56" width="166" height="15" rx="3" fill="#27272A"/>
+  <rect x="214" y="56" width="166" height="15" rx="3" fill="#52525B"/>
+  <text x="388" y="68" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">259 tok/s</text>
 
   <text x="24" y="98" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Inkling 2 Mini (Nib MTP)</text>
-  <rect x="205" y="86" width="175" height="16" rx="3" fill="#27272A"/>
-  <rect x="205" y="86" width="150" height="16" rx="3" fill="#0D9488"/>
-  <text x="388" y="98" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">222 tok/s</text>
+  <rect x="214" y="86" width="166" height="15" rx="3" fill="#27272A"/>
+  <rect x="214" y="86" width="142" height="15" rx="3" fill="#52525B"/>
+  <text x="388" y="98" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">222 tok/s</text>
 
-  <text x="24" y="130" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Nemotron 3.5 30B (1M ctx)</text>
-  <rect x="205" y="118" width="175" height="16" rx="3" fill="#27272A"/>
-  <rect x="205" y="118" width="128" height="16" rx="3" fill="#0D9488"/>
-  <text x="388" y="130" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">190 tok/s</text>
+  <text x="24" y="130" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">Qwen4-35B-A3B (2-slot agg)</text>
+  <rect x="214" y="118" width="166" height="15" rx="3" fill="#27272A"/>
+  <rect x="214" y="118" width="106" height="15" rx="3" fill="#0D9488"/>
+  <text x="388" y="130" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">165.5 tok/s</text>
 
-  <text x="24" y="162" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Qwen3.6-35B (llama.cpp)</text>
-  <rect x="205" y="150" width="175" height="16" rx="3" fill="#27272A"/>
-  <rect x="205" y="150" width="105" height="16" rx="3" fill="#6366F1"/>
-  <text x="388" y="162" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">155 tok/s</text>
+  <text x="24" y="160" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">Qwen4-35B-A3B (short ctx)</text>
+  <rect x="214" y="148" width="166" height="15" rx="3" fill="#27272A"/>
+  <rect x="214" y="148" width="85" height="15" rx="3" fill="#14B8A6"/>
+  <text x="388" y="160" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">132.1 tok/s</text>
 
-  <text x="24" y="194" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Qwen3.8-27B Dense (MTP)</text>
-  <rect x="205" y="182" width="175" height="16" rx="3" fill="#27272A"/>
-  <rect x="205" y="182" width="84" height="16" rx="3" fill="#EA580C"/>
-  <text x="388" y="194" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">124 tok/s</text>
+  <text x="24" y="190" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Qwen4-35B-A3B (65K ctx)</text>
+  <rect x="214" y="178" width="166" height="15" rx="3" fill="#27272A"/>
+  <rect x="214" y="178" width="70" height="15" rx="3" fill="#6366F1"/>
+  <text x="388" y="190" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">108.4 tok/s</text>
 
-  <text x="24" y="228" fill="#8A8A96" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">Live now: 2x single-card Qwen4-35B-A3B IQ4_XS (rdna-boosts) — 132/80 tok/s</text>
+  <text x="24" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Qwen4-35B-A3B (115K ctx)</text>
+  <rect x="214" y="208" width="166" height="15" rx="3" fill="#27272A"/>
+  <rect x="214" y="208" width="52" height="15" rx="3" fill="#6366F1"/>
+  <text x="388" y="220" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">80.3 tok/s</text>
+
+  <text x="24" y="254" fill="#8A8A96" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">Live 2026-12-07: Qwen4-35B-A3B-Heretic-IQ4_XS on llama.cpp rdna-boosts (97fade1)</text>
+  <text x="24" y="270" fill="#8A8A96" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">Card A: 320K unified + vision (q4_0 KV) | Card B: 256K 3-slot coding pool (q8_0 KV)</text>
 
   <!-- Divider -->
-  <line x1="464" y1="22" x2="464" y2="228" stroke="#27272A" stroke-width="1"/>
+  <line x1="472" y1="22" x2="472" y2="264" stroke="#27272A" stroke-width="1"/>
 
   <!-- Right panel: Bare-metal engineering wins -->
-  <text x="488" y="34" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Bare-metal tuning wins</text>
+  <text x="494" y="34" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Bare-metal tuning wins</text>
 
-  <rect x="488" y="52" width="166" height="76" rx="6" fill="#18181B" stroke="#27272A"/>
-  <text x="502" y="76" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">8.8x</text>
-  <text x="502" y="96" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Weight load speed</text>
-  <text x="502" y="114" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">107 to 944 MB/s (T7 SSD)</text>
+  <rect x="494" y="54" width="166" height="88" rx="6" fill="#18181B" stroke="#14B8A6" stroke-width="1.2"/>
+  <text x="508" y="80" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">+62%</text>
+  <text x="508" y="102" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">115K deep context</text>
+  <text x="508" y="120" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">rdna-boosts 80.3 vs 49.5</text>
+  <text x="508" y="134" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">mainline + DFlash2</text>
 
-  <rect x="668" y="52" width="168" height="76" rx="6" fill="#18181B" stroke="#27272A"/>
-  <text x="682" y="76" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">-91%</text>
-  <text x="682" y="96" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">ROCm idle draw</text>
-  <text x="682" y="114" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">106 W to 9 W (1 hw queue)</text>
+  <rect x="672" y="54" width="166" height="88" rx="6" fill="#18181B" stroke="#27272A"/>
+  <text x="686" y="80" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">2,718</text>
+  <text x="686" y="102" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Prefill tok/s (Card B)</text>
+  <text x="686" y="120" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">q8_0 KV, -ub 1024</text>
+  <text x="686" y="134" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">0 amdgpu faults</text>
 
-  <rect x="488" y="142" width="166" height="76" rx="6" fill="#18181B" stroke="#27272A"/>
-  <text x="502" y="166" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">6.5x</text>
-  <text x="502" y="186" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">ComfyUI cold start</text>
-  <text x="502" y="204" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">13 min down to 2 min</text>
+  <rect x="494" y="156" width="166" height="88" rx="6" fill="#18181B" stroke="#27272A"/>
+  <text x="508" y="182" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">8.8x</text>
+  <text x="508" y="204" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">Weight load speed</text>
+  <text x="508" y="222" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">107 to 944 MB/s</text>
+  <text x="508" y="236" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">Hot NVMe SSD staging</text>
 
-  <rect x="668" y="142" width="168" height="76" rx="6" fill="#18181B" stroke="#27272A"/>
-  <text x="682" y="166" fill="#FDBA74" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">0% loss</text>
-  <text x="682" y="186" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">250 W power cap</text>
-  <text x="682" y="204" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">Hotspot 92 C to 86 C</text>
+  <rect x="672" y="156" width="166" height="88" rx="6" fill="#18181B" stroke="#27272A"/>
+  <text x="686" y="182" fill="#FDBA74" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="700">-91%</text>
+  <text x="686" y="204" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600">ROCm idle draw</text>
+  <text x="686" y="222" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">106 W down to 9 W</text>
+  <text x="686" y="236" fill="#B4B4BC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">1 hw queue systemd fix</text>
 </svg>
